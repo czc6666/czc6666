@@ -6,9 +6,9 @@ Indie builder focused on **browser-local, zero-upload web utilities**, printable
 
 ### Web Studios & Tools
 
-- **[CZC Browser Toolkit](https://czcai.cc/tools/)** ([Repo & Zero-Upload Docs](https://github.com/czc6666/czc-local-browser-tools)) — 16 client-side Image, PDF, Shipping Label, and Developer tools powered by HTML5 Canvas, `pdf-lib`, and `pdf.js` (including the [PDF to 4×6 Shipping Label Cropper](https://czcai.cc/tools/en/pdf-to-4x6-label/)).
-- **[SeatCard Studio](https://czcai.cc/seating-chart-maker/)** — Free browser-based wedding & classroom seating chart maker, batch table numbers (1–60), and 8-up folded place cards with 1:1 print PDF exports.
-- **[CraftChart Studio](https://v2.craftchartstudio.com/)** — Free stained glass pattern maker from photos with numbered pieces, copper foil / lead came adjustment, and printable or layered SVG export.
+- **[CZC Browser Toolkit](https://czcai.cc/tools/)** ([Repo & Zero-Upload Docs](https://github.com/czc6666/czc-local-browser-tools)) — 19 client-side Image, PDF, Shipping Label, and Developer/Data tools powered by HTML5 Canvas, `pdf-lib`, and `pdf.js` (including [PDF to 4×6 Shipping Label Cropper](https://czcai.cc/tools/en/pdf-to-4x6-label/), [PDF to Booklet](https://czcai.cc/tools/en/pdf-to-booklet/), [PDF Poster Splitter](https://czcai.cc/tools/en/pdf-poster-splitter/), and [CSV to QBO Converter](https://czcai.cc/tools/en/csv-to-qbo/)).
+- **[SeatCard Studio](https://czcai.cc/seating-chart-maker/)** — Free browser-based wedding & classroom seating chart maker, batch [table numbers](https://czcai.cc/table-number-maker/) (1–60), [folded place cards](https://czcai.cc/place-card-maker/), and [table tent cards](https://czcai.cc/tent-card-maker/) with 1:1 print PDF exports.
+- **[CraftChart Studio](https://czcai.cc/craft/)** — Free browser-local craft pattern studio: [stained glass](https://czcai.cc/craft/), [crochet](https://czcai.cc/craft/crochet-pattern-maker/), [quilt](https://czcai.cc/craft/quilt-pattern-maker/), and [photo-to-stencil](https://czcai.cc/craft/photo-to-stencil/) pattern makers with printable PDF & SVG export.
 
 ---
 
